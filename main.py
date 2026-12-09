@@ -24,7 +24,7 @@ import os
 ENTRY = (
     "ETH drops to $1,380 on Dec 10 after the Fed hikes 25bp to 4.25% "
     "at the Dec 9 FOMC and Warsh's hawkish dots crush risk appetite; "
-    "the call is dead if ETH closes above $1,504."
+    "invalidated by a daily close above $1,504."
 )
 
 MAX_CHARS = 240
